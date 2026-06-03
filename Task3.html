@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Google Clone</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      background:white;
+    }
+
+
+    .navbar{
+      display:flex;
+      justify-content:flex-end;
+      align-items:center;
+      padding:15px 25px;
+      gap:20px;
+    }
+
+    .navbar a{
+      text-decoration:none;
+      color:#000;
+      font-size:14px;
+    }
+
+    .navbar a:hover{
+      text-decoration:underline;
+    }
+
+    .profile{
+      width:35px;
+      height:35px;
+      border-radius:50%;
+      background:#4285f4;
+      color:white;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;
+      cursor:pointer;
+    }
+    .main{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      margin-top:-120px;
+    }
+
+    .logo{
+      font-size:80px;
+      font-weight:bold;
+      margin-bottom:30px;
+    }
+
+    .logo span:nth-child(1){ color:#4285f4; }
+    .logo span:nth-child(2){ color:#ea4335; }
+    .logo span:nth-child(3){ color:#fbbc05; }
+    .logo span:nth-child(4){ color:#4285f4; }
+    .logo span:nth-child(5){ color:#34a853; }
+    .logo span:nth-child(6){ color:#ea4335; }
+
+
+    .search-box{
+      width:90%;
+      max-width:580px;
+      border:1px solid #dcdcdc;
+      border-radius:30px;
+      padding:12px 20px;
+      display:flex;
+      align-items:center;
+      gap:10px;
+      box-shadow:0 1px 6px rgba(32,33,36,0.1);
+    }
+
+    .search-box:hover{
+      box-shadow:0 1px 10px rgba(32,33,36,0.2);
+    }
+
+    .search-box input{
+      border:none;
+      outline:none;
+      width:100%;
+      font-size:16px;
+    }
+
+    .buttons{
+      margin-top:30px;
+    }
+
+    .buttons button{
+      padding:10px 18px;
+      margin:5px;
+      border:none;
+      background:#f8f9fa;
+      cursor:pointer;
+      border-radius:4px;
+      font-size:14px;
+    }
+
+    .buttons button:hover{
+      border:1px solid #dadce0;
+    }
+
+    footer{
+      background:#f2f2f2;
+      padding:15px 30px;
+      display:flex;
+      justify-content:space-between;
+      flex-wrap:wrap;
+    }
+
+    footer a{
+      text-decoration:none;
+      color:#555;
+      margin-right:15px;
+      font-size:14px;
+    }
+
+    footer a:hover{
+      text-decoration:underline;
+    }
+
+    @media(max-width:600px){
+      .logo{
+        font-size:55px;
+      }
+
+      footer{
+        flex-direction:column;
+        gap:10px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="navbar">
+    <a href="#">Gmail</a>
+    <a href="#">Images</a>
+    <div class="profile">P</div>
+  </div>
+
+  <div class="main">
+
+    <div class="logo">
+      <span>G</span>
+      <span>o</span>
+      <span>o</span>
+      <span>g</span>
+      <span>l</span>
+      <span>e</span>
+    </div>
+
+    <div class="search-box">
+      🔍
+      <input type="text" placeholder="Search Google or type a URL">
+      🎤
+    </div>
+
+    <div class="buttons">
+      <button>Google Search</button>
+      <button>I'm Feeling Lucky</button>
+    </div>
+
+  </div>
+
+  <footer>
+    <div>
+      <a href="#">About</a>
+      <a href="#">Advertising</a>
+      <a href="#">Business</a>
+    </div>
+
+    <div>
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Settings</a>
+    </div>
+  </footer>
+
+</body>
+</html>
